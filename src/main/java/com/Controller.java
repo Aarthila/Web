@@ -25,8 +25,8 @@ public class Controller {
 		return "Hello"+a;			//http://localhost:8080/get1/Aarthi
 	}
 	
-	@GetMapping(value="/get2")
-	public String gethello2(@RequestParam String a,@RequestParam String b)
+	@GetMapping(value="/get2/{a}/{b}")
+	public String gethello2(@PathVariable String a,@PathVariable String b)
 	{
 		return "Hello"+a+" "+b;		//http://localhost:8080/get2?a=varun&b=karthi
 	}
